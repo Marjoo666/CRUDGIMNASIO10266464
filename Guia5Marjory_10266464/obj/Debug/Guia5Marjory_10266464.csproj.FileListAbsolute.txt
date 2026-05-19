@@ -1,0 +1,14 @@
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\bin\Debug\Guia5Marjory_10266464.exe.config
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\bin\Debug\Guia5Marjory_10266464.exe
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\bin\Debug\Guia5Marjory_10266464.pdb
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.csproj.AssemblyReference.cache
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.Form1.resources
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.Form2.resources
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.Form3.resources
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.Properties.Resources.resources
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.csproj.GenerateResource.cache
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.csproj.CoreCompileInputs.cache
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.exe
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.pdb
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.exe.config
+C:\Users\Marjory\Documents\ProfeArcy2026\PRACTICA5\Guia5Marjory_10266464\Guia5Marjory_10266464\obj\Debug\Guia5Marjory_10266464.Form4.resources
